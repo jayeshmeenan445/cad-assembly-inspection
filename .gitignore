@@ -1,0 +1,11 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.idea/
+.vscode/
+cad_real_inspection/outputs/
+"@ | Set-Content .gitignore
